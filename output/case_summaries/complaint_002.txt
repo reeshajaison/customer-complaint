@@ -1,0 +1,15 @@
+Case overview
+
+Rohan Iyer reported a leaking NovaBrew Coffee Maker, model NB-200, during its second use and provided an attached photo.
+
+Key issue
+The machine leaks from the base after brewing.
+
+Action taken
+None, as the first agent refused a replacement and the customer requested a supervisor.
+
+Current status
+Open, waiting for supervisor review.
+
+Recommended next action
+Route the case to a supervisor with the extracted issue.

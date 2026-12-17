@@ -1,0 +1,13 @@
+{
+  "customer_name": "Rohan Iyer",
+  "email": "rohan.iyer@example.com",
+  "phone_number": "+91-9123456780",
+  "complaint_category": "Product Defect",
+  "issue_description": "The machine leaks from the base after brewing. This started on the second use.",
+  "resolution_provided": null,
+  "is_complaint": "Yes",
+  "escalation_required": "Yes",
+  "supporting_document_available": "Yes",
+  "overall_case_status": "Escalated",
+  "source_file": "complaint_002.pdf"
+}

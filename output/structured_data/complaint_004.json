@@ -1,0 +1,13 @@
+{
+  "customer_name": "Priya Menon",
+  "email": "priya.menon@example.com",
+  "phone_number": "+91-9988776655",
+  "complaint_category": "Not Applicable",
+  "issue_description": "I want to thank the technician, Arun, who installed my router yesterday. The visit was on time and the connection works.",
+  "resolution_provided": null,
+  "is_complaint": "No",
+  "escalation_required": "No",
+  "supporting_document_available": "No",
+  "overall_case_status": "Not a Complaint",
+  "source_file": "complaint_004.txt"
+}

@@ -1,0 +1,17 @@
+Customer Complaint Record
+
+Customer Name: Ananya Sharma
+Email: ananya.sharma@example.com
+Phone: +91-9876543210
+Product: Home broadband plan
+Date of complaint: 12 March 2026
+
+Complaint:
+I was charged twice for my March broadband bill. The invoice number is INV-2041. Both charges of Rs 999 appear on my card statement.
+
+Resolution provided:
+The duplicate charge of Rs 999 was refunded on 14 March 2026. The customer confirmed the refund on the same call.
+
+Escalation: No
+Supporting documents: The March invoice INV-2041 is attached.
+Case status: Closed after the refund.

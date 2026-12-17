@@ -1,0 +1,14 @@
+Case overview
+The caller reported a washing machine issue via phone using the number 9000012345.
+
+Key issue
+The washing machine makes a loud noise during the spin cycle.
+
+Action taken
+No repair has been done, and no photo was received despite the caller's statement.
+
+Current status
+The overall case status is open.
+
+Recommended next action
+Open: review the case and contact the customer with the available contact details.

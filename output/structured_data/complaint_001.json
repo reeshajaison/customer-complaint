@@ -1,0 +1,13 @@
+{
+  "customer_name": "Ananya Sharma",
+  "email": "ananya.sharma@example.com",
+  "phone_number": "+91-9876543210",
+  "complaint_category": "Billing",
+  "issue_description": "I was charged twice for my March broadband bill. The invoice number is INV-2041.",
+  "resolution_provided": "The duplicate charge of Rs 999 was refunded on 14 March 2026. The customer confirmed the refund on the same call.",
+  "is_complaint": "Yes",
+  "escalation_required": "No",
+  "supporting_document_available": "Yes",
+  "overall_case_status": "Resolved",
+  "source_file": "complaint_001.txt"
+}
